@@ -6,9 +6,24 @@ Byte 1 : 1-8 : Value between 1 and 8 for which pin you are configuring
 Byte 2 : 0-255 : How Many LEDs does this device have?
 
 Byte 3 : enum : Which device class:
-* 0 - RGB Fan
-* 1 - Led Strip
-* 2 - something else
+* 0        Fan
+* 1        LedStrip
+* 2        GPU
+* 3        MotherBoard
+* 4        Keyboard
+* 5        Keypad
+* 6        Mouse
+* 7        MousePad
+* 8        Headset
+* 9        HeadsetStand
+* 10       PSU
+* 11       Cooler
+* 12       Memory
+* 13       Speaker
+* 14       Bulb
+* 15       Other
+* 16       AIO
+* 17       WaterBlock
 
 Byte 4 -> 20 : Name in ascii (can terminate with 13 or 0 pad)
 
