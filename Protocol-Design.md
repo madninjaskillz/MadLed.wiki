@@ -1,6 +1,7 @@
 # Configure
 
 Byte 0 : 0 : Command Identifier (0 = configure)
+
 Byte 1 : 1-8 : Value between 1 and 8 for which pin you are configuring
 
 Byte 2 : 0-255 : How Many LEDs does this device have?
