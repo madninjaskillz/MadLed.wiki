@@ -80,6 +80,11 @@ if pin hasn't been configured, all 0's will be returned.
 
 will return 64 report in the same format as the config packet with first byte replaced with 128
 
+# Present
+
+This will tell the device to present its LEDs
+
+Byte 0 : 3 : Command Identifier (3 = present)
 
 
 
