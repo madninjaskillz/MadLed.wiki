@@ -20,30 +20,31 @@ will return 64 report replicating what was sent with first byte replaced with 12
 
 # Write
 
-LEDs are laid out in one continuous 3 byte stream. IE if you have a device with 2 LEDS on Pin 1, nothing on pin 2, 8 leds on pin 3 and 4 leds on pin 4 then you will have a total of 14 leds
-
 Byte 0 : 1 : Command Identifier (1 = write)
-Byte 1 : 1-255 : page
 
-Byte 2 : RED of first LED
+Byte 1 : 1-8 : Pin
 
-Byte 3 : GREEN of first LED
+Byte 2 : 0-255 : Page
 
-Byte 4 : BLUE of first LED
+Byte 3 : RED of first LED
 
-Byte 5 : RED of 2nd LED
+Byte 4 : GREEN of first LED
 
-Byte 6 : GREEN of 2nd LED
+Byte 5 : BLUE of first LED
 
-Byte 7 : BLUE of 2nd LED
+Byte 6 : RED of 2nd LED
+
+Byte 7 : GREEN of 2nd LED
+
+Byte 8 : BLUE of 2nd LED
 
 ...
 
-Byte 59 : RED of 20th LED
+Byte 60 : RED of 20th LED
 
-Byte 60 : GREEN of 20th LED
+Byte 61 : GREEN of 20th LED
 
-Byte 61 : BLUE of 20th LED
+Byte 62 : BLUE of 20th LED
 
 if you have sent all the LEDS, 0 pad the remaining. if you need more leds send, send 2nd/3rd page
 
